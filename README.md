@@ -1,12 +1,13 @@
 # Site da Orbit
 
 Site institucional estático (HTML/CSS/JS puro, sem build) da Orbit — serviços,
-Orbit Agenda, plano de negócios resumido, identidade e integrantes.
+Orbit Agenda, história, identidade e integrantes.
 Identidade: preto `#050510` + azul `#2E6BFF` + roxo `#7B2FFF` + violeta `#A855F7` + branco.
 Slogan: **EVERYTHING CONNECTED**.
 
-> **Status: pronto para publicar, mas NÃO publicado.** Publicação depende de
-> conta/credencial do GP (AWS Amplify ou GitHub Pages).
+> **Status: publicado** em https://asumiz.github.io/orbit-site/
+> (repositório `Asumiz/orbit-site`, GitHub Pages). Atualizações locais nesta
+> pasta só vão ao ar após novo upload para o repositório.
 
 ## Estrutura
 
@@ -15,23 +16,19 @@ site/
 ├── index.html      # página única (hero, serviços, agenda, plano, identidade, equipe, contato)
 ├── styles.css
 ├── script.js       # menu mobile + cartões dos integrantes (lista INTEGRANTES)
-├── assets/         # logos (planeta, átomo flat, átomo 3D)
+├── assets/         # logos (planeta, átomo flat, átomo 3D) + equipe/ (fotos dos 5 integrantes)
 └── README.md
 ```
 
-## Antes de publicar (pendências)
+## Pendências
 
-1. **Integrantes:** importar fotos e bios resumidas de `siteimnots30.vercel.app`
-   para `assets/` e completar a lista `INTEGRANTES` em `script.js`
-   (campo `foto` = caminho da imagem; sem foto, o cartão mostra iniciais).
-   Em 28/12/2026 o site respondeu, mas sem texto legível extraível
-   (provável SPA) — por isso só o sócio conhecido está no ar e a seção
-   avisa "perfis completos em atualização". Nada foi inventado.
-2. **Contato:** trocar os `href="#"` marcados com `data-todo` em `index.html`
-   pelos links reais de WhatsApp e Instagram da Orbit.
-3. Conferir preços com a régua final escolhida pelo GP
-   (plano de ofertas × tabela de prospects divergem na mensalidade).
-4. Opcional: domínio próprio e e-mail profissional.
+1. ~~Integrantes~~ — feito em 28/12/2026: 5 cartões (Victor Gabriel,
+   Matheus Luis, João Lopes, Gustavo Pereira, Artur Augusto) com fotos em
+   `assets/equipe/`, a partir de `siteimnots30.vercel.app`.
+2. ~~WhatsApp~~ — feito em 28/12/2026: botões wa.me/5511961801790 nos
+   cartões de serviço e no contato, ao lado do Instagram @orbit.vjg.
+   A seção de plano de negócios foi removida do site a pedido do GP.
+3. Opcional: domínio próprio e e-mail profissional.
 
 ## Testar localmente
 
