@@ -1,18 +1,39 @@
 // Orbit — site institucional (estático, sem coleta de dados)
 
-// Integrantes da Orbit.
-// TODO (GP/Rebeca): importar fotos e bios resumidas de siteimnots30.vercel.app
-// para assets/ e completar esta lista. Na tentativa de 28/12/2026 o site
-// respondeu, mas sem texto legível extraível (provável SPA), então nenhum
-// integrante além do sócio conhecido foi incluído — nada foi inventado.
+// Integrantes da Orbit — nomes, cargos, bios resumidas e fotos públicos de
+// siteimnots30.vercel.app, indicados pelo GP em 28/12/2026.
 // Formato: { nome, cargo, bio, foto } — foto é caminho em assets/ ou null
 // (sem foto, o cartão mostra as iniciais).
 const INTEGRANTES = [
   {
-    nome: "Gustavo",
-    cargo: "Sócio · Tecnologia e segurança",
-    bio: "Redes e infraestrutura de formação, atuação em cibersegurança (DAM/PAM e integração de SIEM). Na Orbit, desenha os sistemas, a automação e a parte de segurança — e fala direto com cada cliente.",
-    foto: null
+    nome: "Victor Gabriel",
+    cargo: "CTO · Chief Technology Officer",
+    bio: "Arquitetura e inovação tecnológica: lidera o desenvolvimento e a arquitetura de sistemas da Orbit, incluindo a plataforma, o roadmap técnico, a infraestrutura em nuvem, performance e escalabilidade.",
+    foto: "assets/equipe/victor-gabriel.jpg"
+  },
+  {
+    nome: "Matheus Luis",
+    cargo: "Brand & Social Strategist",
+    bio: "Identidade visual e posicionamento da marca: redes sociais, campanhas, estratégia de conteúdo e relacionamento com a comunidade.",
+    foto: "assets/equipe/matheus-luis.jpg"
+  },
+  {
+    nome: "João Lopes",
+    cargo: "CFO · Chief Financial Officer",
+    bio: "Gestão financeira: planejamento, fluxo de caixa, orçamento, viabilidade de projetos e estratégia de investimentos.",
+    foto: "assets/equipe/joao-lopes.jpg"
+  },
+  {
+    nome: "Gustavo Pereira",
+    cargo: "Head de Cibersegurança",
+    bio: "Proteção de dados e sistemas, testes de invasão, análise de vulnerabilidades, monitoramento de ameaças e resposta a incidentes.",
+    foto: "assets/equipe/gustavo-pereira.jpg"
+  },
+  {
+    nome: "Artur Augusto",
+    cargo: "CISO · Chief Information Security Officer",
+    bio: "Governança e estratégia de segurança da informação: políticas, compliance, gestão de riscos, auditorias e conscientização da equipe.",
+    foto: "assets/equipe/artur-augusto.jpg"
   }
 ];
 
