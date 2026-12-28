@@ -3,19 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Orbit — Everything Connected | Sistemas e automação para pequenos negócios</title>
-<meta name="description" content="Orbit: agendamento com lembrete no WhatsApp, automação e segurança básica para pequenos negócios em Barueri, Jandira e região. Everything Connected.">
+<title>Orbit — Everything Connected | Produtos de tecnologia para pequenos negócios</title>
+<meta name="description" content="Orbit: startup de Barueri criada por três amigos. Agendamento, automação, cardápio digital, presença digital e segurança para pequenos negócios. Everything Connected.">
 <meta property="og:title" content="Orbit — Everything Connected">
-<meta property="og:description" content="Sistemas simples que resolvem a dor semanal do seu negócio: agendamento, automação e segurança para PMEs.">
+<meta property="og:description" content="Produtos de tecnologia simples que resolvem a dor semanal do seu negócio: agendamento, automação e segurança para PMEs.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/logo-planeta.png">
 <link rel="icon" type="image/png" href="assets/logo-planeta.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="stars" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<div class="progresso" id="progresso" aria-hidden="true"></div>
 
-<header class="topo">
+<header class="topo" id="topo">
   <a class="marca" href="#inicio" aria-label="Orbit — início">
     <img src="assets/logo-planeta.png" alt="Símbolo da Orbit: planeta com anel azul e roxo">
     <span>ORBIT<small>EVERYTHING CONNECTED</small></span>
@@ -24,8 +29,8 @@
   <nav id="menu" class="menu">
     <a href="#servicos">Serviços</a>
     <a href="#agenda">Orbit Agenda</a>
+    <a href="#historia">História</a>
     <a href="#plano">Plano de negócios</a>
-    <a href="#identidade">Identidade</a>
     <a href="#equipe">Integrantes</a>
     <a class="cta-mini" href="#contato">Falar com a Orbit</a>
   </nav>
@@ -34,11 +39,15 @@
 <main id="inicio">
   <!-- HERO -->
   <section class="hero">
-    <div class="hero-texto">
-      <p class="kicker">Barueri · Jandira · região</p>
-      <h1>Seu negócio em órbita.<br><span class="grad">Sem bagunça na agenda.</span></h1>
-      <p class="lead">A Orbit cria sistemas simples para pequenos negócios: o cliente agenda pelo link, recebe confirmação e lembrete no WhatsApp, e você só olha a agenda pronta. Menos falta, menos mensagem fora de hora, mais tempo pra atender.</p>
-      <div class="acoes">
+    <div class="orbe orbe-a" aria-hidden="true"></div>
+    <div class="orbe orbe-b" aria-hidden="true"></div>
+    <div class="orbe orbe-c" aria-hidden="true"></div>
+    <div class="hero-conteudo">
+      <img class="hero-logo flutua" src="assets/logo-planeta.png" alt="Símbolo da Orbit: planeta com anel azul e roxo">
+      <p class="kicker pill">Barueri · Jandira · região</p>
+      <h1>Seu negócio em órbita.<br><span class="grad animado">Sem bagunça na agenda.</span></h1>
+      <p class="lead">A Orbit cria produtos de tecnologia simples para pequenos negócios: o cliente agenda pelo link, recebe confirmação e lembrete no WhatsApp, e você só olha a agenda pronta. Menos falta, menos mensagem fora de hora, mais tempo pra atender.</p>
+      <div class="acoes centro">
         <a class="btn primario" href="#agenda">Conhecer o Orbit Agenda</a>
         <a class="btn fantasma" href="#servicos">Ver todos os serviços</a>
       </div>
@@ -48,19 +57,27 @@
         <li>Suporte local, em horário comercial</li>
       </ul>
     </div>
-    <div class="hero-arte">
-      <img src="assets/logo-atomo-3d.jpg" alt="Logo da Orbit: átomo tridimensional iridescente com o nome ORBIT e o slogan Everything Connected">
-    </div>
+    <a class="desce" href="#servicos" aria-label="Descer para os serviços"><span></span></a>
+  </section>
+
+  <!-- MANIFESTO -->
+  <section class="manifesto" aria-label="Manifesto da Orbit">
+    <p class="reveal">Tecnologia de empresa grande,</p>
+    <p class="reveal"><span class="grad">tamanho de negócio de bairro.</span></p>
+    <p class="manifesto-sub reveal">Sem sistema gigante que ninguém usa. Sem contrato armadilha. Sem promessa milagrosa.</p>
   </section>
 
   <!-- SERVIÇOS -->
   <section id="servicos" class="secao">
-    <p class="kicker">Serviços</p>
-    <h2>O que a Orbit faz</h2>
-    <p class="intro">Uma oferta principal, dois complementos e o site como porta de entrada. Nada de sistema gigante que ninguém usa: escopo fechado, preço claro e entrega rápida.</p>
-    <div class="grade">
-      <article class="cartao destaque">
-        <span class="tag">Oferta principal</span>
+    <div class="cabecalho reveal">
+      <p class="kicker">Serviços</p>
+      <h2 class="titulo-grad">O que a Orbit faz</h2>
+      <p class="intro">Um produto principal e um ecossistema em volta dele: tudo que o pequeno negócio precisa pra sair do caderno e da bagunça no WhatsApp, com escopo fechado e entrega rápida. Valores só em proposta, depois de entender o seu caso.</p>
+    </div>
+    <div class="grade servicos">
+      <article class="cartao destaque reveal">
+        <span class="tag">Produto principal</span>
+        <div class="icone" aria-hidden="true">◐</div>
         <h3>Orbit Agenda</h3>
         <p>Agendamento pelo link + confirmação e lembrete automáticos no WhatsApp + painel simples pro dono. Feito para barbearias e salões — e, na expansão, tatuadores e estética.</p>
         <ul>
@@ -69,15 +86,14 @@
           <li>Cliente agenda sem criar conta: nome e telefone bastam</li>
           <li>Treinamento rápido e manual de uma página</li>
         </ul>
-        <p class="preco">Implantação a partir de <strong>R$ 297</strong> + <strong>R$ 97/mês</strong> <span>(Essencial, 1–3 profissionais)</span></p>
         <div class="acoes cartao-acoes">
-          <a class="btn primario" href="https://www.instagram.com/orbit.vjg/" target="_blank" rel="noopener">Pedir o Orbit Agenda no Instagram</a>
-          <a class="btn fantasma" href="#contato">Outras formas de contato</a>
+          <a class="btn primario" href="https://www.instagram.com/orbit.vjg/" target="_blank" rel="noopener">Pedir o Orbit Agenda</a>
         </div>
       </article>
 
-      <article class="cartao">
-        <span class="tag">Complemento</span>
+      <article class="cartao reveal">
+        <span class="tag">Automação</span>
+        <div class="icone" aria-hidden="true">⚡</div>
         <h3>Automação para PME</h3>
         <p>Pacotes fechados para processo manual repetitivo, sem robô que finge ser humano.</p>
         <ul>
@@ -86,15 +102,62 @@
           <li>Lembrete de cobrança educado, antes e depois do vencimento</li>
           <li>Organização de leads com status simples</li>
         </ul>
-        <p class="preco">Implantação a partir de <strong>R$ 497</strong> + <strong>R$ 97–197/mês</strong></p>
         <div class="acoes cartao-acoes">
-          <a class="btn primario" href="https://www.instagram.com/orbit.vjg/" target="_blank" rel="noopener">Pedir a Automação para PME no Instagram</a>
-          <a class="btn fantasma" href="#contato">Outras formas de contato</a>
+          <a class="btn primario" href="https://www.instagram.com/orbit.vjg/" target="_blank" rel="noopener">Pedir automação</a>
         </div>
       </article>
 
-      <article class="cartao">
-        <span class="tag">Complemento</span>
+      <article class="cartao reveal">
+        <span class="tag">Alimentação</span>
+        <div class="icone" aria-hidden="true">▦</div>
+        <h3>Cardápio digital e pedidos</h3>
+        <p>Cardápio pelo link com pedido montado e enviado direto pro seu WhatsApp, sem depender só de plataforma de delivery.</p>
+        <ul>
+          <li>Cardápio com fotos, categorias e adicionais</li>
+          <li>Pedido chega organizado: itens, endereço e forma de pagamento</li>
+          <li>Link e QR code pro balcão, bio e Google</li>
+          <li>Você atualiza item e disponibilidade sem programar</li>
+        </ul>
+        <div class="acoes cartao-acoes">
+          <a class="btn primario" href="https://www.instagram.com/orbit.vjg/" target="_blank" rel="noopener">Pedir cardápio digital</a>
+        </div>
+      </article>
+
+      <article class="cartao reveal">
+        <span class="tag">Estúdios</span>
+        <div class="icone" aria-hidden="true">✎</div>
+        <h3>Orçamento para tatuadores e estúdios</h3>
+        <p>Formulário de orçamento que já coleta ideia, tamanho, local do corpo e referência — e organiza a fila de projetos.</p>
+        <ul>
+          <li>Pedido de orçamento guiado, sem conversa perdida no direct</li>
+          <li>Registro de sinal e confirmação de sessão</li>
+          <li>Lembrete de sessão e de cuidados pós-tattoo</li>
+          <li>Histórico de clientes e projetos num lugar só</li>
+        </ul>
+        <div class="acoes cartao-acoes">
+          <a class="btn primario" href="https://www.instagram.com/orbit.vjg/" target="_blank" rel="noopener">Pedir sistema de orçamento</a>
+        </div>
+      </article>
+
+      <article class="cartao reveal">
+        <span class="tag">Presença digital</span>
+        <div class="icone" aria-hidden="true">◎</div>
+        <h3>Google e Instagram arrumados</h3>
+        <p>Seu negócio achável e com cara profissional onde o cliente procura: Google, Maps e Instagram.</p>
+        <ul>
+          <li>Perfil da empresa no Google completo: horário, fotos e serviços</li>
+          <li>Bio, destaques e link do Instagram organizados</li>
+          <li>Identidade visual simples e consistente</li>
+          <li>Roteiro de avaliações para clientes satisfeitos</li>
+        </ul>
+        <div class="acoes cartao-acoes">
+          <a class="btn primario" href="https://www.instagram.com/orbit.vjg/" target="_blank" rel="noopener">Pedir presença digital</a>
+        </div>
+      </article>
+
+      <article class="cartao reveal">
+        <span class="tag">Segurança</span>
+        <div class="icone" aria-hidden="true">⬡</div>
         <h3>Segurança básica para PME</h3>
         <p>Pacote “casa arrumada”, em linguagem de dono, sem terrorismo comercial.</p>
         <ul>
@@ -103,89 +166,102 @@
           <li>Revisão de quem tem acesso a quê</li>
           <li>Conscientização da equipe contra golpes e phishing</li>
         </ul>
-        <p class="preco">Projeto fechado de <strong>R$ 997 a R$ 1.997</strong>, com relatório simples</p>
         <div class="acoes cartao-acoes">
-          <a class="btn primario" href="https://www.instagram.com/orbit.vjg/" target="_blank" rel="noopener">Pedir a Segurança básica no Instagram</a>
-          <a class="btn fantasma" href="#contato">Outras formas de contato</a>
+          <a class="btn primario" href="https://www.instagram.com/orbit.vjg/" target="_blank" rel="noopener">Pedir avaliação de segurança</a>
         </div>
       </article>
 
-      <article class="cartao">
+      <article class="cartao reveal">
         <span class="tag">Porta de entrada</span>
+        <div class="icone" aria-hidden="true">⬔</div>
         <h3>Site institucional</h3>
-        <p>Site simples e rápido — quem somos, serviços, endereço e botão de agendar/WhatsApp — como entrada para o sistema recorrente.</p>
+        <p>Site simples e rápido — quem somos, serviços, endereço e botão de agendar — como entrada para o sistema recorrente.</p>
         <ul>
-          <li>Barato dentro do pacote Agenda/Automação</li>
           <li>Já nasce apontando para agendamento e captura de lead</li>
-          <li>Sem mensalidade, só sob avaliação</li>
+          <li>Responsivo, rápido e com a cara do seu negócio</li>
+          <li>Feito pra ser encontrado no Google</li>
         </ul>
-        <p class="preco">A partir de <strong>R$ 0–297</strong> com mensalidade do sistema</p>
         <div class="acoes cartao-acoes">
-          <a class="btn primario" href="https://www.instagram.com/orbit.vjg/" target="_blank" rel="noopener">Pedir o site institucional no Instagram</a>
-          <a class="btn fantasma" href="#contato">Outras formas de contato</a>
+          <a class="btn primario" href="https://www.instagram.com/orbit.vjg/" target="_blank" rel="noopener">Pedir um site</a>
+        </div>
+      </article>
+
+      <article class="cartao reveal">
+        <span class="tag">Sob medida</span>
+        <div class="icone" aria-hidden="true">⌘</div>
+        <h3>Integrações e sistemas sob medida</h3>
+        <p>Quando a ferramenta pronta não resolve: conectamos o que você já usa e construímos só a peça que falta.</p>
+        <ul>
+          <li>Integração entre agenda, planilha, pagamento e WhatsApp</li>
+          <li>Painéis e relatórios do tamanho da sua operação</li>
+          <li>Protótipo rápido antes de fechar o escopo</li>
+          <li>Documentação simples do que foi entregue</li>
+        </ul>
+        <div class="acoes cartao-acoes">
+          <a class="btn primario" href="https://www.instagram.com/orbit.vjg/" target="_blank" rel="noopener">Contar meu caso</a>
+        </div>
+      </article>
+
+      <article class="cartao reveal">
+        <span class="tag">Recorrente</span>
+        <div class="icone" aria-hidden="true">↻</div>
+        <h3>Suporte e manutenção mensal</h3>
+        <p>Depois que o sistema entra no ar, a gente continua por perto: ajuste, atualização e olho no funcionamento.</p>
+        <ul>
+          <li>Suporte em horário comercial, com canal e prazo claros</li>
+          <li>Pequenos ajustes e atualizações de conteúdo</li>
+          <li>Monitoramento e backup acompanhados</li>
+          <li>Melhorias a partir do uso real, sem empurrar pacote</li>
+        </ul>
+        <div class="acoes cartao-acoes">
+          <a class="btn primario" href="https://www.instagram.com/orbit.vjg/" target="_blank" rel="noopener">Pedir suporte mensal</a>
         </div>
       </article>
     </div>
-    <p class="nota">Valores de partida para a região, confirmados em proposta fechada antes de qualquer contrato. A Orbit não promete lotar sua agenda nem eliminar faltas — promete processo organizado, lembrete feito e agenda visível.</p>
+    <p class="nota reveal">A Orbit não promete lotar sua agenda nem eliminar faltas — promete processo organizado, lembrete feito e agenda visível. Chama no direct que a gente mostra a demonstração e monta a proposta do seu caso.</p>
   </section>
 
   <!-- COMO FUNCIONA -->
   <section id="agenda" class="secao faixa">
-    <p class="kicker">Orbit Agenda</p>
-    <h2>Como funciona, em 4 passos</h2>
+    <div class="cabecalho reveal">
+      <p class="kicker">Orbit Agenda</p>
+      <h2 class="titulo-grad">Como funciona, em 4 passos</h2>
+    </div>
     <ol class="passos">
-      <li><strong>Você recebe o link</strong><span>Coloca na bio do Instagram, no Google e no balcão, com QR code.</span></li>
-      <li><strong>O cliente agenda</strong><span>Escolhe serviço, profissional e horário livre no celular, sem baixar nada.</span></li>
-      <li><strong>O WhatsApp confirma e lembra</strong><span>Confirmação na hora e lembrete antes do horário, pra reduzir falta.</span></li>
-      <li><strong>Você vê a agenda pronta</strong><span>Painel do dia e da semana, com cancelar, remarcar e bloquear horário.</span></li>
+      <li class="reveal"><strong>Você recebe o link</strong><span>Coloca na bio do Instagram, no Google e no balcão, com QR code.</span></li>
+      <li class="reveal"><strong>O cliente agenda</strong><span>Escolhe serviço, profissional e horário livre no celular, sem baixar nada.</span></li>
+      <li class="reveal"><strong>O WhatsApp confirma e lembra</strong><span>Confirmação na hora e lembrete antes do horário, pra reduzir falta.</span></li>
+      <li class="reveal"><strong>Você vê a agenda pronta</strong><span>Painel do dia e da semana, com cancelar, remarcar e bloquear horário.</span></li>
     </ol>
-    <p class="nota">Quem preferir o jeito antigo continua chamando no WhatsApp — você lança no painel em segundos. O link é uma porta a mais, não uma obrigação.</p>
+    <p class="nota reveal">Quem preferir o jeito antigo continua chamando no WhatsApp — você lança no painel em segundos. O link é uma porta a mais, não uma obrigação.</p>
   </section>
 
-  <!-- PLANO DE NEGÓCIOS -->
-  <section id="plano" class="secao">
-    <p class="kicker">Plano de negócios</p>
-    <h2>Modelo simples, recorrente e honesto</h2>
-    <p class="intro">A tese da Orbit é direta: não vender site solto, e sim um sistema que resolve uma dor semanal do negócio, com mensalidade. É assim que uma operação enxuta, com tecnologia e IA, sustenta suporte de verdade sem virar agência sob demanda.</p>
-    <div class="grade tres">
-      <article class="cartao">
-        <h3>Nicho inicial</h3>
-        <p>Barbearias e salões pequenos de Barueri, Jandira e entorno: dor semanal visível (falta e agenda bagunçada), decisor no local e solução replicável. Tatuador e estética entram como expansão do mesmo motor.</p>
-      </article>
-      <article class="cartao">
-        <h3>Receita recorrente</h3>
-        <p>Implantação única + mensalidade por cliente ativo. Cenários ilustrativos do plano, antes de custos e impostos: 5 clientes ≈ R$ 535/mês; 10 ≈ R$ 1.120/mês; 20 ≈ R$ 2.240/mês. São cenários de planejamento, não promessa de faturamento.</p>
-      </article>
-      <article class="cartao">
-        <h3>Operação enxuta</h3>
-        <p>Produto padronizado, implantação em dias, suporte em horário comercial com fronteiras claras e agentes de IA apoiando por dentro — quem decide, aprova e fala com o cliente é gente da Orbit.</p>
-      </article>
+  <!-- HISTÓRIA / IDENTIDADE -->
+  <section id="historia" class="secao">
+    <div class="cabecalho reveal">
+      <p class="kicker">Nossa história</p>
+      <h2 class="titulo-grad">Três amigos, uma órbita</h2>
+      <p class="intro">A Orbit é uma startup nascida em Barueri, criada por três amigos no meio de 2026 para oferecer produtos de tecnologia a quem geralmente fica de fora dela: o pequeno negócio de bairro.</p>
     </div>
-    <div class="fases">
-      <h3>Fases do plano</h3>
-      <ol>
-        <li><strong>Validar:</strong> demonstração pronta, primeiros clientes fundadores e entrega caprichada.</li>
-        <li><strong>Padronizar:</strong> checklist de implantação e suporte a partir do que os primeiros clientes ensinarem.</li>
-        <li><strong>Expandir:</strong> complementos de automação e segurança para a base, depois novos nichos do mesmo motor.</li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- IDENTIDADE -->
-  <section id="identidade" class="secao faixa">
-    <p class="kicker">Identidade</p>
-    <h2>Everything Connected</h2>
-    <div class="identidade">
-      <img src="assets/logo-atomo.png" alt="Símbolo secundário da Orbit: átomo roxo">
-      <div>
-        <p>A Orbit nasceu em Barueri/SP como empresa de tecnologia (Inova Simples) para conectar pequenos negócios às ferramentas que as grandes já usam — sem complexidade, sem contrato armadilha e sem promessa milagrosa.</p>
+    <div class="historia">
+      <div class="historia-arte reveal">
+        <img src="assets/logo-atomo-3d.jpg" alt="Logo da Orbit: átomo tridimensional iridescente com o nome ORBIT e o slogan Everything Connected">
+      </div>
+      <div class="historia-texto">
+        <p class="reveal">A gente via o mesmo roteiro se repetir na região: barbearia com agenda no caderno, salão perdendo horário por falta de lembrete, lanchonete refém de plataforma, dono respondendo mensagem fora de hora. Tecnologia pra resolver isso já existia — só chegava cara, complicada ou feita pra empresa grande.</p>
+        <p class="reveal">Então os três resolveram construir a versão do tamanho certo: produto simples, implantação rápida, suporte de quem conhece a região e preço que cabe no caixa de quem está começando. <strong>Everything Connected</strong> é isso: conectar o pequeno negócio às ferramentas que as grandes já usam, sem a complexidade que vem junto.</p>
+        <ol class="linha-tempo">
+          <li class="reveal"><span>Meio de 2026</span><strong>A Orbit nasce em Barueri</strong><p>Três amigos formalizam a startup e definem a tese: produto recorrente que resolve uma dor semanal, não site solto.</p></li>
+          <li class="reveal"><span>Primeiros produtos</span><strong>Orbit Agenda sai do papel</strong><p>Agendamento pelo link com lembrete no WhatsApp vira o produto principal, cercado de automação, presença digital e segurança.</p></li>
+          <li class="reveal"><span>Agora</span><strong>Validação com clientes da região</strong><p>Implantação acompanhada de perto em Barueri, Jandira e entorno, aprendendo com cada negócio antes de escalar.</p></li>
+        </ol>
         <ul class="valores">
-          <li><strong>Clareza:</strong> escopo, preço e limite ditos antes de fechar.</li>
-          <li><strong>Simplicidade:</strong> sistema que o dono usa de verdade, não vitrine.</li>
-          <li><strong>Segurança:</strong> dado do cliente tratado com seriedade desde o primeiro dia.</li>
-          <li><strong>Presença local:</strong> atendimento de quem conhece a região.</li>
+          <li class="reveal"><strong>Clareza:</strong> escopo, preço e limite ditos antes de fechar.</li>
+          <li class="reveal"><strong>Simplicidade:</strong> sistema que o dono usa de verdade, não vitrine.</li>
+          <li class="reveal"><strong>Segurança:</strong> dado do cliente tratado com seriedade desde o primeiro dia.</li>
+          <li class="reveal"><strong>Presença local:</strong> atendimento de quem conhece a região.</li>
         </ul>
-        <div class="paleta" aria-label="Paleta de cores da Orbit">
+        <div class="paleta reveal" aria-label="Paleta de cores da Orbit">
           <span style="--c:#050510" title="Fundo #050510"></span>
           <span style="--c:#2E6BFF" title="Azul #2E6BFF"></span>
           <span style="--c:#7B2FFF" title="Roxo #7B2FFF"></span>
@@ -196,31 +272,68 @@
     </div>
   </section>
 
+  <!-- PLANO DE NEGÓCIOS -->
+  <section id="plano" class="secao faixa">
+    <div class="cabecalho reveal">
+      <p class="kicker">Plano de negócios</p>
+      <h2 class="titulo-grad">Modelo simples, recorrente e honesto</h2>
+      <p class="intro">A tese da Orbit é direta: não vender site solto, e sim um produto que resolve uma dor semanal do negócio, com mensalidade. É assim que uma startup enxuta, com tecnologia e IA, sustenta suporte de verdade sem virar agência sob demanda.</p>
+    </div>
+    <div class="grade tres">
+      <article class="cartao reveal">
+        <h3>Nicho inicial</h3>
+        <p>Barbearias e salões pequenos de Barueri, Jandira e entorno: dor semanal visível (falta e agenda bagunçada), decisor no local e solução replicável. Tatuador, estética e alimentação entram como expansão do mesmo motor.</p>
+      </article>
+      <article class="cartao reveal">
+        <h3>Receita recorrente</h3>
+        <p>Implantação única + mensalidade por cliente ativo. Cenários ilustrativos do plano, antes de custos e impostos: 5 clientes ≈ R$ 535/mês; 10 ≈ R$ 1.120/mês; 20 ≈ R$ 2.240/mês. São cenários de planejamento, não promessa de faturamento.</p>
+      </article>
+      <article class="cartao reveal">
+        <h3>Operação enxuta</h3>
+        <p>Produto padronizado, implantação em dias, suporte em horário comercial com fronteiras claras e agentes de IA apoiando por dentro — quem decide, aprova e fala com o cliente é gente da Orbit.</p>
+      </article>
+    </div>
+    <div class="fases reveal">
+      <h3>Fases do plano</h3>
+      <ol>
+        <li><strong>Validar:</strong> demonstração pronta, primeiros clientes fundadores e entrega caprichada.</li>
+        <li><strong>Padronizar:</strong> checklist de implantação e suporte a partir do que os primeiros clientes ensinarem.</li>
+        <li><strong>Expandir:</strong> complementos de automação e segurança para a base, depois novos nichos do mesmo motor.</li>
+      </ol>
+    </div>
+  </section>
+
   <!-- INTEGRANTES -->
   <section id="equipe" class="secao">
-    <p class="kicker">Integrantes</p>
-    <h2>Quem faz a Orbit</h2>
-    <p class="intro">Gente de tecnologia da região, com pé em redes, infraestrutura e segurança — e IA trabalhando nos bastidores para a operação caber numa equipe enxuta.</p>
+    <div class="cabecalho reveal">
+      <p class="kicker">Integrantes</p>
+      <h2 class="titulo-grad">Quem faz a Orbit</h2>
+      <p class="intro">Três amigos de tecnologia da região, com pé em redes, infraestrutura e segurança — e IA trabalhando nos bastidores para a operação caber numa equipe enxuta.</p>
+    </div>
     <div class="grade equipe" id="equipeGrade"></div>
     <p class="nota" id="equipeNota">Perfis completos da equipe em atualização.</p>
   </section>
 
   <!-- CONTATO -->
   <section id="contato" class="secao contato">
-    <img src="assets/logo-planeta.png" alt="" aria-hidden="true">
-    <h2>Quer ver como ficaria no seu negócio?</h2>
-    <p>Em 3 minutos a gente mostra a demonstração com serviços parecidos com os seus. Se não fizer sentido, sem compromisso.</p>
-    <div class="acoes centro">
-      <a class="btn primario" href="https://www.instagram.com/orbit.vjg/" target="_blank" rel="noopener">Pedir pelo Instagram @orbit.vjg</a>
+    <div class="contato-caixa reveal">
+      <div class="orbe orbe-contato" aria-hidden="true"></div>
+      <img class="flutua" src="assets/logo-planeta.png" alt="" aria-hidden="true">
+      <h2 class="titulo-grad">Quer ver como ficaria no seu negócio?</h2>
+      <p>Em 3 minutos a gente mostra a demonstração com serviços parecidos com os seus. Se não fizer sentido, sem compromisso.</p>
+      <div class="acoes centro">
+        <a class="btn primario grande" href="https://www.instagram.com/orbit.vjg/" target="_blank" rel="noopener">Pedir pelo Instagram @orbit.vjg</a>
+      </div>
+      <p class="nota">Chama no direct dizendo qual serviço tu quer, que a gente responde com a demonstração e a proposta. WhatsApp comercial em breve.</p>
     </div>
-    <p class="nota">Chama no direct dizendo qual serviço tu quer, que a gente responde com a demonstração e a proposta. WhatsApp comercial em breve.</p>
   </section>
 </main>
 
 <footer>
+  <img src="assets/logo-planeta.png" alt="" aria-hidden="true">
   <p><strong>ORBIT</strong> · Everything Connected</p>
-  <p>ORBIT VJG INOVA SIMPLES (I.S.) · Barueri/SP · Sistemas, automação e segurança para pequenos negócios</p>
-  <p class="miudo">© <span id="ano"></span> Orbit. Preços e condições confirmados em proposta. Este site não coleta dados pessoais.</p>
+  <p>ORBIT VJG INOVA SIMPLES (I.S.) · Barueri/SP · Produtos de tecnologia para pequenos negócios</p>
+  <p class="miudo">© <span id="ano"></span> Orbit. Valores e condições confirmados em proposta. Este site não coleta dados pessoais.</p>
 </footer>
 
 <script src="script.js"></script>
