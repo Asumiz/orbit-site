@@ -104,3 +104,7 @@ footer strong{color:var(--texto);letter-spacing:.2em}
   .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;padding:1rem;background:rgba(5,5,16,.97);border-bottom:1px solid var(--linha)}
   .menu.aberto{display:flex}
 }
+
+/* Botões de pedido dentro dos cartões de serviço */
+.cartao-acoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.cartao-acoes .btn { font-size: 0.92rem; padding: 10px 16px; }
