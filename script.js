@@ -7,31 +7,31 @@
 const INTEGRANTES = [
   {
     nome: "Victor Gabriel",
-    cargo: "CTO · Chief Technology Officer",
-    bio: "Arquitetura e inovação tecnológica: lidera o desenvolvimento e a arquitetura de sistemas da Orbit, incluindo a plataforma, o roadmap técnico, a infraestrutura em nuvem, performance e escalabilidade.",
+    cargo: "CEO · Sócio-fundador",
+    bio: "Lidera a estratégia e a visão da Orbit: define para onde a empresa vai, quais produtos construir e como crescer, cuidando das decisões de negócio e das parcerias.",
     foto: "assets/equipe/victor-gabriel.jpg"
   },
   {
-    nome: "Matheus Luis",
-    cargo: "Brand & Social Strategist",
-    bio: "Identidade visual e posicionamento da marca: redes sociais, campanhas, estratégia de conteúdo e relacionamento com a comunidade.",
-    foto: "assets/equipe/matheus-luis.jpg"
+    nome: "Gustavo Silva",
+    cargo: "CTO · Sócio-fundador",
+    bio: "Responsável pela tecnologia da Orbit: arquitetura dos sistemas, infraestrutura, automações e segurança da informação, com pé em redes e cibersegurança.",
+    foto: "assets/equipe/gustavo-pereira.jpg"
   },
   {
     nome: "João Lopes",
-    cargo: "CFO · Chief Financial Officer",
+    cargo: "CFO · Sócio-fundador",
     bio: "Gestão financeira: planejamento, fluxo de caixa, orçamento, viabilidade de projetos e estratégia de investimentos.",
     foto: "assets/equipe/joao-lopes.jpg"
   },
   {
-    nome: "Gustavo Pereira",
-    cargo: "Head de Cibersegurança",
-    bio: "Proteção de dados e sistemas, testes de invasão, análise de vulnerabilidades, monitoramento de ameaças e resposta a incidentes.",
-    foto: "assets/equipe/gustavo-pereira.jpg"
+    nome: "Matheus Luis",
+    cargo: "Marketing e Marca",
+    bio: "Identidade visual e posicionamento da marca: redes sociais, campanhas, estratégia de conteúdo e relacionamento com a comunidade.",
+    foto: "assets/equipe/matheus-luis.jpg"
   },
   {
     nome: "Artur Augusto",
-    cargo: "CISO · Chief Information Security Officer",
+    cargo: "Segurança da Informação",
     bio: "Governança e estratégia de segurança da informação: políticas, compliance, gestão de riscos, auditorias e conscientização da equipe.",
     foto: "assets/equipe/artur-augusto.jpg"
   }
